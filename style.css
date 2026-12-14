@@ -1,0 +1,169 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Georgia;
+    margin: 0;
+    color: #333333;
+}
+
+/* Başlık */
+.baslik {
+    background-color: #164c40;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.baslik h1 {
+    margin: 10px;
+    font-size: 25px;
+}
+
+/* Menü */
+.menu {
+    margin-top: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* Ana içerik */
+.ana-icerik {
+    width: 700px;
+    margin: 25px auto;
+    background-color: #f3e8d2;
+    padding: 15px;
+    overflow: hidden;
+}
+
+/* Sol sütun */
+.sol {
+    width: 30%;
+    float: left;
+}
+
+.sol img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.sol h3 {
+    margin-top: 15px;
+}
+
+.sol p {
+    font-size: 13px;
+}
+
+/* Sağ sütun */
+.sag {
+    width: 65%;
+    float: right;
+}
+
+.sag h2 {
+    font-size: 19px;
+    margin-top: 5px;
+}
+
+.sag p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.sag ul {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Temizleme */
+.temizle {
+    clear: both;
+}
+
+/* Konum */
+.konum {
+    margin-top: 20px;
+    padding: 5px;
+}
+
+.konum h2 {
+    font-size: 19px;
+}
+
+.konum p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Renkli alt alan */
+.renkli-alan {
+    width: 700px;
+    margin: 20px auto;
+}
+
+/* Sol yeşil kutu */
+.renk-sol {
+    width: 25%;
+    height: 190px;
+    float: left;
+    background-color: #8ed8b5;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+/* Sağ taraf */
+.renk-sag {
+    width: 75%;
+    float: right;
+}
+
+/* Üst kırmızı kutu */
+.renk-ust {
+    height: 70px;
+    background-color: #d58b8b;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+/* Alt kutular */
+.renk-alt {
+    margin-top: 10px;
+}
+
+.renk-orta {
+    width: 50%;
+    height: 100px;
+    float: left;
+    background-color: #a9aaa6;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+.renk-kirmizi {
+    width: 50%;
+    height: 100px;
+    float: right;
+    background-color: #d58b8b;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+/* Alt bilgi */
+.footer {
+    background-color: #164c40;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
